@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Engineer × Designer</title>
+<meta name="description" content="エンジニアリングとデザイン、両方の視点から手を動かすクリエイターのポートフォリオサイト。">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<a href="#main" class="skip-link">メインコンテンツへスキップ</a>
+
+<header class="site-header" id="site-header">
+  <a href="#hero" class="logo en">Portfolio<span class="logo-dot">.</span></a>
+
+  <nav class="site-nav" id="site-nav">
+    <a href="#about"><span class="nav-num en">01</span>About</a>
+    <a href="#skills"><span class="nav-num en">02</span>Skills</a>
+    <a href="#contact"><span class="nav-num en">03</span>Contact</a>
+  </nav>
+
+  <button class="nav-toggle" id="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="main">
+
+  <section id="hero" class="hero">
+    <div class="hero-inner reveal" data-reveal="hero">
+      <p class="hero-eyebrow en">ENGINEER <span class="hero-eyebrow-cross">×</span> DESIGNER</p>
+      <h1 class="hero-title">
+        <span class="hero-line">ロジックと<span class="highlight">デザイン</span>の、</span>
+        <span class="hero-line">境界を<span class="highlight">溶かす</span>。</span>
+      </h1>
+      <p class="hero-sub">設計から実装まで、一人で線を引く。</p>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="次のセクションへスクロール">
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+      <span class="scroll-cue-text en">SCROLL</span>
+    </a>
+
+    <div class="hero-shape hero-shape--circle" aria-hidden="true"></div>
+    <div class="hero-shape hero-shape--star en" aria-hidden="true">✦</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track en">
+      <span>DESIGN</span><span>×</span><span>ENGINEERING</span><span>×</span>
+      <span>UI/UX</span><span>×</span><span>FRONTEND</span><span>×</span>
+      <span>CREATIVE CODE</span><span>×</span>
+      <span>DESIGN</span><span>×</span><span>ENGINEERING</span><span>×</span>
+      <span>UI/UX</span><span>×</span><span>FRONTEND</span><span>×</span>
+      <span>CREATIVE CODE</span><span>×</span>
+    </div>
+  </div>
+
+  <section id="about" class="section about">
+    <div class="section-head reveal">
+      <span class="section-number en">(01)</span>
+      <h2 class="section-title en">About</h2>
+    </div>
+
+    <div class="about-content">
+      <p class="about-lead reveal">
+        エンジニアリングとデザイン、<span class="highlight">両方の視点</span>から
+        物事を考えるのが好きです。
+      </p>
+      <p class="reveal">
+        UIの見た目だけでなく、それを支える設計や実装まで一貫して手を動かせることが強みです。
+      </p>
+      <p class="reveal">
+        技術的な制約を理解した上でデザインを提案できること。<br>
+        逆に、デザインの意図を汲んで実装できること。
+      </p>
+      <p class="reveal">
+        その両方をつなぐ役割を、これからも大切にしていきたいと思っています。
+      </p>
+    </div>
+
+    <div class="about-shape about-shape--circle reveal" aria-hidden="true"></div>
+  </section>
+
+  <div class="marquee marquee--reverse" aria-hidden="true">
+    <div class="marquee-track en">
+      <span>FIGMA</span><span>·</span><span>JAVASCRIPT</span><span>·</span>
+      <span>HTML / CSS</span><span>·</span><span>PROTOTYPING</span><span>·</span>
+      <span>REACT</span><span>·</span>
+      <span>FIGMA</span><span>·</span><span>JAVASCRIPT</span><span>·</span>
+      <span>HTML / CSS</span><span>·</span><span>PROTOTYPING</span><span>·</span>
+      <span>REACT</span><span>·</span>
+    </div>
+  </div>
+
+  <section id="skills" class="section skills">
+    <div class="section-head reveal">
+      <span class="section-number en">(02)</span>
+      <h2 class="section-title en">Skills</h2>
+    </div>
+
+    <p class="skills-lead reveal">
+      デザインツールと実装技術、両方の領域を横断して扱います。
+      数値はあくまで目安ですが、<span class="highlight">得意領域</span>の輪郭が伝われば。
+    </p>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title en">Design</h3>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">Figma</span>
+              <span class="skill-percent en">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:90%"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">Adobe XD</span>
+              <span class="skill-percent en">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:75%"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">Illustrator</span>
+              <span class="skill-percent en">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:70%"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">Photoshop</span>
+              <span class="skill-percent en">65%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:65%"></div></div>
+          </li>
+        </ul>
+        <ul class="skill-tags">
+          <li>UI設計</li><li>ワイヤーフレーム</li><li>プロトタイピング</li>
+        </ul>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title en">Engineering</h3>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">HTML / CSS</span>
+              <span class="skill-percent en">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:95%"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">JavaScript</span>
+              <span class="skill-percent en">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:85%"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">React</span>
+              <span class="skill-percent en">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:75%"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-item-head">
+              <span class="skill-name en">Git / GitHub</span>
+              <span class="skill-percent en">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--fill:80%"></div></div>
+          </li>
+        </ul>
+        <ul class="skill-tags">
+          <li>フロントエンド実装</li><li>アニメーション実装</li><li>パフォーマンス改善</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track en">
+      <span>LET'S TALK</span><span>✦</span><span>LET'S BUILD</span><span>✦</span>
+      <span>LET'S TALK</span><span>✦</span><span>LET'S BUILD</span><span>✦</span>
+      <span>LET'S TALK</span><span>✦</span><span>LET'S BUILD</span><span>✦</span>
+    </div>
+  </div>
+
+  <section id="contact" class="section contact">
+    <div class="section-head reveal">
+      <span class="section-number en">(03)</span>
+      <h2 class="section-title en">Contact</h2>
+    </div>
+
+    <div class="contact-content">
+      <p class="contact-lead reveal">
+        お仕事のご相談やご質問など、<span class="highlight">お気軽に</span>ご連絡ください。
+      </p>
+
+      <a href="mailto:contact@example.com" class="contact-btn reveal">
+        <span class="contact-btn-text en">SAY HELLO</span>
+        <span class="contact-btn-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <p class="contact-note reveal">SNSリンクは準備中です。</p>
+    </div>
+
+    <div class="contact-shape contact-shape--star en reveal" aria-hidden="true">✦</div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-copy en">&copy; 2026 Portfolio. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="#hero">Top</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
